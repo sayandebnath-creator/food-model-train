@@ -1,0 +1,41 @@
+1. Creates venv
+2. Activates venv
+3. Installs requirements
+4. Runs FastAPI server
+
+train = data used to teach the model
+val (validation) = data used to check how good it learned
+
+downloading images -> labeling
+
+Annotate → Train (train.py) → Test (infer.py) → Integrate (API)
+
+mps = Apple Metal Performance Shaders
+
+
+WHAT IS THE PLAN:-
+
+You chose React Native + FastAPI + YOLOv8
+
+You downloaded food images (few classes to start)
+
+You annotated images with bounding boxes (Roboflow)
+
+You created food.yaml to define dataset & classes
+
+You trained YOLOv8 on Mac M2 using mps
+
+You use infer.py only to test detections
+
+You maintain a manual calorie database (AI-assisted later)
+
+connect YOLO inference → calorie logic → API → app 🚀
+
+
+Mental model (keep this)
+train/ = learning data
+val/ = exam paper
+train.py = teacher
+
+
+LabelImg → YOLO format → YOLOv8 (PyTorch) → Train → Detect

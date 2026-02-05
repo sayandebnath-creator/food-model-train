@@ -1,0 +1,30 @@
+path: dataset
+train: images/train
+val: images/val
+
+names:
+  0: pizza
+  1: burger
+  2: rice
+  3: dosa
+  4: pasta
+  5: salad
+  6: sandwich
+  7: sushi
+  8: steak
+  9: soup
+  10: fries
+  11: cake
+  12: ice_cream
+  13: noodles
+  14: curry
+  15: taco
+  16: burrito
+  17: pancake
+  18: waffle
+  19: smoothie
+  20: coffee
+  21: tea
+  22: juice
+  23: soda
+  24: water
